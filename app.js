@@ -587,7 +587,7 @@ const app = {
     }
 
     // Scroll to top
-    window.scrollTo(0, 0);,
+    window.scrollTo(0, 0);
 
   handleDashboardCTA() {
     // Handle the CTA button on dashboard
